@@ -1,62 +1,72 @@
 <h1 align="center">Carlos Hemkes Mañueco</h1>
 
 <p align="center">
-  <b>Computer Systems Engineer · MSc in Networks & Telecommunications</b><br>
-  Software, networks, cloud and cybersecurity
+  <b>Ingeniero de Software Full Stack · Especialista en Frontend y Producto</b><br>
+  Vue · React · Next.js · .NET · Laravel · TypeScript
 </p>
 
 <p align="center">
-  <a href="https://www.carloshm.dev"><img src="https://img.shields.io/badge/Website-carloshm.dev-0e75b6?style=for-the-badge&logo=google-chrome&logoColor=white" /></a>
-  <a href="https://github.com/chemkes1999?tab=followers"><img src="https://img.shields.io/github/followers/chemkes1999?label=Followers&style=for-the-badge&logo=github&color=0e75b6" /></a>
-  <img src="https://komarev.com/ghpvc/?username=chemkes1999&style=for-the-badge&color=0e75b6&label=Profile%20views" />
+  <a href="https://www.carloshm.dev"><img src="https://img.shields.io/badge/Portafolio-carloshm.dev-0e75b6?style=for-the-badge&logo=google-chrome&logoColor=white" /></a>
+  <a href="https://linkedin.com/in/carlosshm"><img src="https://img.shields.io/badge/LinkedIn-Carlos_Hemkes-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="mailto:c.hemkes1999@gmail.com"><img src="https://img.shields.io/badge/Email-Contacto-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 </p>
 
-## About me
+## Sobre mí
 
-I work at the intersection of **software engineering, network infrastructure, cloud computing and cybersecurity**. My goal is to build systems that are secure, scalable and practical.
+Soy Ingeniero en Sistemas Computacionales y Maestro en Redes y Telecomunicaciones. Tengo más de 4 años de experiencia construyendo aplicaciones web completas, interfaces de alto rendimiento y sistemas empresariales en producción.
 
-- Backend and REST API development with **.NET / C#, Node.js and PHP**
-- Web applications with **Vue.js, TypeScript and Laravel**
-- Cloud fundamentals with **AWS and Microsoft Azure**
-- Networks, routing, system support and security fundamentals
-- Applied AI and prompt engineering for developer productivity
+Actualmente me desempeño en **BePartners** como **Desarrollador Full Stack**, trabajando con Vue 3, Quasar, TypeScript, .NET, Laravel y PostgreSQL/MySQL. He participado en plataformas con **215,000+ documentos procesados** y **1,400+ usuarios activos**.
 
-## Featured projects
+- Arquitectura frontend y diseño de producto con React 19, Next.js y Vue 3
+- Sistemas empresariales con .NET, Laravel, Node.js y Clean Architecture
+- Integraciones con ERP, APIs REST, JSON-RPC, WebSockets y mapas en tiempo real
+- Firma electrónica, trazabilidad documental y cumplimiento NOM-151
+- Bases de datos PostgreSQL/MySQL y pruebas automatizadas con Cypress
+- Desarrollo asistido por IA y Spec-Driven Development (SDD)
 
-| Project | Description | Stack |
-| --- | --- | --- |
-| [HotelJaragua](https://github.com/chemkes1999/HotelJaragua) | Hotel management application | TypeScript |
-| [LegacyOfTheCards](https://github.com/chemkes1999/LegacyOfTheCards) | Strategic collectible card game experience inspired by Yu-Gi-Oh! | TypeScript |
-| [cleanerpc](https://github.com/chemkes1999/cleanerpc) | Utility for PC cleaning and maintenance | Python |
-| [IA](https://github.com/chemkes1999/IA) | C# assistant project | C# |
-| [Gasto](https://github.com/chemkes1999/Gasto) | Personal expense control application with CSV export | Java |
-| [PurchaseControl](https://github.com/chemkes1999/PurchaseControl) | Purchase and expense management system | Python |
+## Experiencia destacada
 
-## Tech stack
+### BePartners · 2024 – Actualidad
 
-### Development
+- Diseño e implementación de interfaces modulares con Vue 3 + Quasar y TypeScript
+- Flujos de firma electrónica para múltiples firmantes y auditoría NOM-151
+- Sistemas de compras, presupuestos, almacén y activos fijos integrados con Odoo
+- Plataforma jurídica modular con pruebas end-to-end mediante Cypress
+- Monitoreo, diagnóstico y resolución de incidencias en producción
 
+### Azit Developers · 2022 – 2024
+
+- Interfaces modernas y accesibles con Vue.js, TypeScript y JavaScript
+- Gestión centralizada de estado con Pinia
+- Desarrollo de sistemas de compras, inventarios, servicios y control escolar
+
+## Tecnologías
+
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=csharp&logoColor=white)
 ![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-
-### Frameworks and tools
-
-![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white)
 ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
-![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Cypress](https://img.shields.io/badge/Cypress-17202C?style=flat-square&logo=cypress&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
-## GitHub activity
+## Proyectos públicos
+
+| Proyecto | Descripción | Tecnología |
+| --- | --- | --- |
+| [HotelJaragua](https://github.com/chemkes1999/HotelJaragua) | Aplicación de gestión hotelera | TypeScript |
+| [LegacyOfTheCards](https://github.com/chemkes1999/LegacyOfTheCards) | Juego estratégico de cartas coleccionables | TypeScript |
+| [cleanerpc](https://github.com/chemkes1999/cleanerpc) | Utilidad para limpieza y mantenimiento de PC | Python |
+| [PurchaseControl](https://github.com/chemkes1999/PurchaseControl) | Sistema de control de compras y gastos | Python |
+| [Gasto](https://github.com/chemkes1999/Gasto) | Control de gastos personales con exportación CSV | Java |
+| [IA](https://github.com/chemkes1999/IA) | Proyecto de asistente desarrollado en C# | C# |
+
+## Actividad en GitHub
 
 <p align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=chemkes1999&show_icons=true&theme=vue-dark&hide_border=true&rank_icon=github" />
@@ -67,7 +77,8 @@ I work at the intersection of **software engineering, network infrastructure, cl
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=chemkes1999&theme=vue-dark&hide_border=true" />
 </p>
 
-## Get in touch
-
-- 🌐 **Portfolio:** [carloshm.dev](https://www.carloshm.dev)
-- 💼 **GitHub:** [github.com/chemkes1999](https://github.com/chemkes1999)
+<p align="center">
+  <a href="https://www.carloshm.dev"><b>Visita mi portafolio</b></a> ·
+  <a href="https://linkedin.com/in/carlosshm"><b>LinkedIn</b></a> ·
+  <a href="mailto:c.hemkes1999@gmail.com"><b>Contacto</b></a>
+</p>
